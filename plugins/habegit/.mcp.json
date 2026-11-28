@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "habegit": {
+      "type": "http",
+      "url": "${HABEGIT_URL:-https://habegit.davebuilds.net}/mcp",
+      "headers": {
+        "X-Habegit-Token": "${HABEGIT_TOKEN:-}"
+      },
+      "headersHelper": "\"${CLAUDE_PLUGIN_ROOT}/scripts/mcp-headers.sh\""
+    }
+  }
+}
